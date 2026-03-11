@@ -1,0 +1,14 @@
+C:\Users\User\source\repos\Taxsiii2\Taxsiii2\bin\Debug\net8.0\Taxsiii2.exe
+C:\Users\User\source\repos\Taxsiii2\Taxsiii2\bin\Debug\net8.0\Taxsiii2.deps.json
+C:\Users\User\source\repos\Taxsiii2\Taxsiii2\bin\Debug\net8.0\Taxsiii2.runtimeconfig.json
+C:\Users\User\source\repos\Taxsiii2\Taxsiii2\bin\Debug\net8.0\Taxsiii2.dll
+C:\Users\User\source\repos\Taxsiii2\Taxsiii2\bin\Debug\net8.0\Taxsiii2.pdb
+C:\Users\User\source\repos\Taxsiii2\Taxsiii2\obj\Debug\net8.0\Taxsiii2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\Taxsiii2\Taxsiii2\obj\Debug\net8.0\Taxsiii2.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\Taxsiii2\Taxsiii2\obj\Debug\net8.0\Taxsiii2.AssemblyInfo.cs
+C:\Users\User\source\repos\Taxsiii2\Taxsiii2\obj\Debug\net8.0\Taxsiii2.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\Taxsiii2\Taxsiii2\obj\Debug\net8.0\Taxsiii2.dll
+C:\Users\User\source\repos\Taxsiii2\Taxsiii2\obj\Debug\net8.0\refint\Taxsiii2.dll
+C:\Users\User\source\repos\Taxsiii2\Taxsiii2\obj\Debug\net8.0\Taxsiii2.pdb
+C:\Users\User\source\repos\Taxsiii2\Taxsiii2\obj\Debug\net8.0\Taxsiii2.genruntimeconfig.cache
+C:\Users\User\source\repos\Taxsiii2\Taxsiii2\obj\Debug\net8.0\ref\Taxsiii2.dll
